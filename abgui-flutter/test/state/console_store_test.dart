@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The console is the ONE place in this app where argv is authored by a human, so it is the one
 // place where "writes go through their gated surface" cannot be guaranteed structurally by

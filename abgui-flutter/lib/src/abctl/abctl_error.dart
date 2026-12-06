@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 /// The typed outcome of one abctl invocation, mapped from its exit code + stderr
 /// (see `docs/abgui-design.md` §2.5). Ported from the Swift `AbctlError` enum.

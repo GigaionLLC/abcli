@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // What "connected" means, and what it deliberately does not mean. The seam overridden here is the
 // process factory, so the recording runner, the redaction and the `--context` threading are the

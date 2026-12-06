@@ -65,7 +65,7 @@ a spinner.
 - **Plan (Phase 1)** — `seed` (live → `gitops/` tree + committed baseline via one `fields[]` list call),
   `validate` (pluggable via `$ABCTL_VALIDATOR`, else a built-in check), `diff` + `sync --dry-run` (the full
   3-way plan: git ↔ baseline ↔ live).
-- **Engineering baseline** — Cobra CLI (help/completion/version), AGPL-3.0-or-later, race-tested unit + `httptest`
+- **Engineering baseline** — Cobra CLI (help/completion/version), MIT, race-tested unit + `httptest`
   suite (`internal/reconcile` 3-way matrix, ES256 sign/verify, client pagination/429/403, gitops, config,
   hash), Makefile, `.golangci.yml` (golangci-lint v2), version via ldflags.
 - **CI** — GitHub Actions: build/vet/race-test on **Linux + macOS**, golangci-lint v2, and a **gated,

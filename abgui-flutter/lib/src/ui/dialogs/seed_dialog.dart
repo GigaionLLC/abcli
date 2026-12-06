@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 /// The gate in front of `abctl seed` — the verb that turns a plain folder into a GitOps
 /// workspace by downloading live tenant state into it.

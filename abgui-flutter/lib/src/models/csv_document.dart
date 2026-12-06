@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Port note (rule 6): the Swift type conformed to SwiftUI's `FileDocument` so `.fileExporter`
 // could hand it to a save panel. That conformance is macOS plumbing, not contract — in Flutter

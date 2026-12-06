@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Decode tests against golden JSON captured from real `abctl … -o json`, ported from the Swift
 // app's ContractTests/CSVDocumentTests/CommandRecordTests. These fixtures ARE the contract

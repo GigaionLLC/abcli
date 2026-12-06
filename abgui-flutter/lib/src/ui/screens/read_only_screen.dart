@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 /// One screen for all eight live Apple Business inventories, driven by [ReadOnlyKind] — the same
 /// shape the Swift `ReadOnlyListView` had, and for the same reason: the eight screens differ only

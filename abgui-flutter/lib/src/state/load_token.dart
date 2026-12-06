@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 /// The two things every store in this layer needs from a load that are not domain state: a way
 /// to ask "is the result I am about to publish still the one anybody is waiting for?", and a way

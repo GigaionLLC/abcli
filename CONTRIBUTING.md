@@ -16,3 +16,8 @@
 
 ## Commits / PRs
 - Focused commits with a clear rationale ("why", not just "what").
+
+## License
+abctl and abgui are licensed under the [MIT License](LICENSE). By opening a pull request you agree that your
+contribution is licensed under the same terms. No CLA or sign-off is required.
+New source files carry the two-line header `Copyright 2026 Gigaion, LLC` / `SPDX-License-Identifier: MIT`.

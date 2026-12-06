@@ -996,6 +996,6 @@ so abgui **degrades gracefully** against an older `abctl` instead of breaking.
 
 ## License
 
-[AGPL-3.0-or-later](../LICENSE) — Copyright © 2026 **Gigaion, LLC**. See [../NOTICE](../NOTICE). Add the two-line
-SPDX header (`// Copyright 2026 Gigaion, LLC` / `// SPDX-License-Identifier: AGPL-3.0-or-later`) to every `.swift`
+[MIT](../LICENSE) — Copyright © 2026 **Gigaion, LLC**. See [../NOTICE](../NOTICE). Add the two-line
+SPDX header (`// Copyright 2026 Gigaion, LLC` / `// SPDX-License-Identifier: MIT`) to every `.swift`
 file, and ship `LICENSE` + `NOTICE` inside the `.app` and the release zip.

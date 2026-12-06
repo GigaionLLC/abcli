@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Tests for the command-transparency layer: what abgui SHOWS an administrator must be an
 // accurate, runnable, secret-free rendering of what it actually executed.

@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Exercises the runner against a REAL child process, because every property worth testing
 // here is a property of pipes and process teardown — a fake `Process` would assert that the
