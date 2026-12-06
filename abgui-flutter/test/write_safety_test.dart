@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // THE WRITE BATTERY. Seven invariants, one group each, every test named after the rule it
 // defends — so a failure here explains itself without anyone having to reconstruct why the

@@ -9,7 +9,7 @@ design: [docs/design-abctl.md](docs/design-abctl.md) · app provisioning:
 - [x] **Read** — `auth whoami`, `get {configurations,configuration,blueprints,blueprint,devices,audit}`
   (table + `--json`), `get configuration --profile`, `api`. Live-verified.
 - [x] **Plan (Phase 1)** — `seed`, `validate`, `diff` + `sync --dry-run` (3-way plan). Live-verified.
-- [x] **Engineering baseline** — Cobra, AGPL-3.0-or-later, race-tested unit + httptest suite, Makefile, golangci
+- [x] **Engineering baseline** — Cobra, MIT, race-tested unit + httptest suite, Makefile, golangci
   (v2), version ldflags.
 - [x] **CI** — GitHub Actions: build/vet/race-test on **Linux + macOS**, golangci-lint v2, and a **gated
   read-only live integration test** (`TestLiveReadOnly`, `-tags=integration`) that self-skips without secrets.

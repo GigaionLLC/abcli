@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The rollback surface. Listing is a filesystem walk and reaches nothing; Restore is a gated
 // tenant write, and it is the reason this file is a battery rather than a smoke test.

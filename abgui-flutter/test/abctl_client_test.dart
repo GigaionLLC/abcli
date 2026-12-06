@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The client's behaviour against a canned runner: exit-code mapping, decode order, the per-verb
 // budgets and the workspace cwd. Ported from `Tests/abguiTests/ContractTests.swift`, whose fake

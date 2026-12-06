@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The shell's contract, which is one sentence: NOTHING IS EVER REPLACED BY A SPINNER.
 //

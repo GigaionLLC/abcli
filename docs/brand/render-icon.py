@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright 2026 Gigaion, LLC
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: MIT
 """Generate the abcli suite icon — SVG and PNG — from ONE set of constants.
 
     python docs/brand/render-icon.py

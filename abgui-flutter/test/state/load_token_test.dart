@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The staleness rule, and the reason it is a type. Each case names the Swift bug it prevents:
 // `AppModel` kept `loadGeneration` and `workGeneration` as bare `Int`s, and the comment above the

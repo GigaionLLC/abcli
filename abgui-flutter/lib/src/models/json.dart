@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Typed readers for the JSON abctl prints. Every model in this directory decodes through
 // these instead of casting `json['x'] as String`, for the same reason the Swift originals

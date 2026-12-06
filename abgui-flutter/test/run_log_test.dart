@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The run log is the only copy of a failed 2 a.m. sync that survives the window being closed,
 // so the things tested here are the ones that make it usable afterwards: it is self-describing,

@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The locator is the genuinely new part of the port — the Swift original had one candidate on
 // one platform — so the bundle layouts are pinned here. `candidates` is pure, which is what

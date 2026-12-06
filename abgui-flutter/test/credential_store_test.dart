@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The store holds an Apple private key that cannot be re-downloaded, so the permission step is
 // tested against the real filesystem on whichever platform this runs — asserting the POSIX mode

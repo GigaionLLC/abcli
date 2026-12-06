@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // THE SPECIFICATION. Every assertion here is a line of abctl's command-line contract, ported
 // from the frozen Swift app's `Tests/abguiTests/ContractTests.swift` (each ported case names

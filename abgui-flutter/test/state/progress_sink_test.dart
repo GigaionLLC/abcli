@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The coalescer. What is under test is not "lines arrive" but the RATE at which the UI is asked to
 // redraw: a plan against a real tenant arrives as a burst of hundreds of stderr lines, and one

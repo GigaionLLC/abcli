@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 /// The rollback browser: every pre-overwrite copy abctl filed under `gitops/archive/`, and the one
 /// button that puts one back.

@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Per-pane isolation, which is the whole reason this layer is many small notifiers instead of one
 // model. Every case here is a bug the Swift app shipped with a single `isLoading`/`loadError`:

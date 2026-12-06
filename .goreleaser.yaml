@@ -110,7 +110,7 @@ release:
     download with `cosign verify-blob --bundle checksums.txt.sigstore.json checksums.txt`.
 
     ---
-    Licensed **AGPL-3.0-or-later**. Copyright 2026 Gigaion, LLC.
+    Licensed **MIT**. Copyright 2026 Gigaion, LLC.
 
 # Distribution taps — enable once the tap repos + a HOMEBREW_TAP_TOKEN secret exist:
 # homebrew_casks:

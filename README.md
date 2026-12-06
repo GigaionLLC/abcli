@@ -61,7 +61,7 @@ them, so your MDM profiles and blueprint membership live in version control like
   `-o csv` on every list.
 - **Deployment plumbing, gated.** `assign|unassign --server` (bulk device→MDM assignment with `--wait`
   activity polling), blueprint + MDM-server lifecycle commands — same confirm gates as every other write.
-- **Enterprise-grade engineering.** Cobra CLI, AGPL-3.0-or-later, race-tested unit + `httptest` suite,
+- **Enterprise-grade engineering.** Cobra CLI, MIT, race-tested unit + `httptest` suite,
   `golangci-lint` clean, gated live integration tests, and a Makefile — Linux/macOS CI.
 
 ## abgui — desktop app
@@ -435,4 +435,4 @@ Review it with the same judgment you would apply to any production infrastructur
 
 ## License
 
-[AGPL-3.0-or-later](LICENSE) — Copyright © 2026 **Gigaion, LLC**.
+[MIT](LICENSE) — Copyright © 2026 **Gigaion, LLC**.

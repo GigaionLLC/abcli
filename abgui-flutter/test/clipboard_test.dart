@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // Both behaviours under test are the ones a bare `Clipboard.setData` call at a call site would
 // get wrong: copying nothing wipes what the user had, and a channel failure escapes into the

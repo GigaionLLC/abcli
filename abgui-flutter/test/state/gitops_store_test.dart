@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The workspace verbs. Two independent operations (compute the plan, verify the profiles) that a
 // user can start in either order — which is exactly the shape that produced the Swift app's

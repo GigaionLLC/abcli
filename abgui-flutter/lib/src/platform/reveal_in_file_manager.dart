@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 import 'dart:io';
 
 /// Show a file in the desktop's file manager, SELECTED — not merely open its folder.

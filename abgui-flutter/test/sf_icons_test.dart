@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The icon table is data the model layer hands to the view layer as bare strings, which means a
 // typo or a missing row is a runtime miss, not a compile error. These tests are the compiler

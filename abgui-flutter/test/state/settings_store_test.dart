@@ -1,5 +1,5 @@
 // Copyright 2026 Gigaion, LLC
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The context store is READ here and never written, and the two presentation choices survive a
 // relaunch. Both halves have a failure mode worth pinning: a list that could not be read must not
